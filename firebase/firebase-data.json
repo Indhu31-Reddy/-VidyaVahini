@@ -1,0 +1,46 @@
+{
+  "routes": {
+    "route_001": {
+      "routeId": "route_001",
+      "name": "Dharwad → SDM College",
+      "stops": ["Kalaghatagi", "Bridge", "Market Square", "Circle", "SDM Gate"],
+      "avgTimeBetweenStopsMin": 7,
+      "pings": {
+        "ping_demo1": {
+          "landmark": "Bridge",
+          "timestamp": 1714204800000,
+          "userId": "demo_user"
+        }
+      }
+    },
+    "route_002": {
+      "routeId": "route_002",
+      "name": "Hubli Junction → University",
+      "stops": ["Railway Station", "KCD Circle", "Gandhi Nagar", "Campus Gate"],
+      "avgTimeBetweenStopsMin": 8,
+      "pings": {}
+    },
+    "route_003": {
+      "routeId": "route_003",
+      "name": "Navalgund → Dharwad City",
+      "stops": ["Navalgund Depot", "Byahatti", "Jubilee Circle", "Dharwad City"],
+      "avgTimeBetweenStopsMin": 10,
+      "pings": {}
+    }
+  },
+  "breakdowns": {
+    "route_001": {
+      "active": false,
+      "reportedAt": 0
+    },
+    "route_002": {
+      "active": false,
+      "reportedAt": 0
+    },
+    "route_003": {
+      "active": false,
+      "reportedAt": 0
+    }
+  },
+  "users": {}
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://vidya-vahini-bd170-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">242208062488</string>
+    <string name="google_api_key" translatable="false">AIzaSyCWNlGu3CiduZOoJAC5o3gtKRlIPoTnjbw</string>
+    <string name="google_app_id" translatable="false">1:242208062488:android:590c4c41070af1ba0dd76d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCWNlGu3CiduZOoJAC5o3gtKRlIPoTnjbw</string>
+    <string name="google_storage_bucket" translatable="false">vidya-vahini-bd170.firebasestorage.app</string>
+    <string name="project_id" translatable="false">vidya-vahini-bd170</string>
+</resources>

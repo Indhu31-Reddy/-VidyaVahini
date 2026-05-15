@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "routes": {
+      ".read": true,
+      "$routeId": {
+        "pings": {
+          ".write": "auth != null"
+        }
+      }
+    },
+    "breakdowns": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "users": {
+      "$uid": {
+        ".read": "$uid === auth.uid",
+        ".write": "$uid === auth.uid"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/item_route.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/item_route.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/item_ping.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/item_ping.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/activity_dashboard.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/activity_splash.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/activity_route_selection.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_route_selection.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-mergeDebugResources-36:/layout/activity_settings.xml",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_settings.xml"
+    }
+]

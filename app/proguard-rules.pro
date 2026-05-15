@@ -1,0 +1,2 @@
+-keep class com.example.vidyavahini.models.** { *; }
+-keep class com.google.firebase.** { *; }

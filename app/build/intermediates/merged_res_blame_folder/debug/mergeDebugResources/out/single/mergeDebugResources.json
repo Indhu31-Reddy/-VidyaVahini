@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_bus_stop_bg.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/bus_stop_bg.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_chip_blue_bg.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/chip_blue_bg.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_item_ping.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/item_ping.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_activity_splash.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_item_route.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/item_route.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_activity_route_selection.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_route_selection.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_circle_primary_bg.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/circle_primary_bg.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_chip_green_bg.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/chip_green_bg.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_activity_settings.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_circle_primary_small.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/circle_primary_small.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/drawable_input_background.xml.flat",
+        "source": "com.example.vidyavahini.app-main-39:/drawable/input_background.xml"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.vidyavahini.app-debug-37:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.vidyavahini.app-main-39:/mipmap-xhdpi/ic_launcher_round.png"
+    }
+]

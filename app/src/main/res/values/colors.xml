@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary (Blue) -->
+    <color name="colorPrimary">#005DAC</color>
+    <color name="colorPrimaryContainer">#1976D2</color>
+    <color name="colorOnPrimaryContainer">#FFFFFF</color>
+
+    <!-- Secondary (Orange) -->
+    <color name="colorSecondary">#8F4E00</color>
+    <color name="colorSecondaryContainer">#FF8F06</color>
+    <color name="colorOnSecondaryContainer">#623300</color>
+
+    <!-- Tertiary (Green) -->
+    <color name="colorTertiary">#006C1B</color>
+    <color name="colorTertiaryContainer">#278631</color>
+
+    <!-- Background / Surface -->
+    <color name="colorBackground">#F9F9FF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorSurfaceContainer">#ECEDF6</color>
+
+    <!-- Text colors -->
+    <color name="colorOnBackground">#181C21</color>
+    <color name="colorOnSurfaceVariant">#414752</color>
+    <color name="colorOutline">#717783</color>
+
+    <!-- Error -->
+    <color name="colorError">#BA1A1A</color>
+
+    <!-- System -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
